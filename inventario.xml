@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="transformacion.xsl"?>
+
+<inventario>
+    <objeto>
+        <id>001</id>
+        <nombre>Teclado Mecánico RGB (Switches Red)</nombre>
+        <categoria>Periféricos</categoria>
+        <estado>Casi nuevo</estado>
+        <propietario>Ana Gómez</propietario>
+        <precio>25€</precio>
+    </objeto>
+
+    <objeto>
+        <id>002</id>
+        <nombre>Ratón Inalámbrico Logitech M185</nombre>
+        <categoria>Periféricos</categoria>
+        <estado>Usado</estado>
+        <propietario>Carlos Ruiz</propietario>
+        <precio>8€</precio>
+    </objeto>
+
+    <objeto>
+        <id>003</id>
+        <nombre>Cable HDMI a HDMI 2 Metros</nombre>
+        <categoria>Cables</categoria>
+        <estado>Nuevo</estado>
+        <propietario>Lucía Fernández</propietario>
+        <precio>3€</precio>
+    </objeto>
+
+    <objeto>
+        <id>004</id>
+        <nombre>Memoria RAM Corsair 16GB (2x8GB) DDR4</nombre>
+        <categoria>Componentes</categoria>
+        <estado>Usado</estado>
+        <propietario>Marcos López</propietario>
+        <precio>30€</precio>
+    </objeto>
+
+    <objeto>
+        <id>005</id>
+        <nombre>Disco Duro Externo Seagate 1TB</nombre>
+        <categoria>Almacenamiento</categoria>
+        <estado>Buen estado</estado>
+        <propietario>Elena Martínez</propietario>
+        <precio>20€</precio>
+    </objeto>
+
+    <objeto>
+        <id>006</id>
+        <nombre>Monitor LG 24 pulgadas 75Hz</nombre>
+        <categoria>Pantallas</categoria>
+        <estado>Usado</estado>
+        <propietario>David Sánchez</propietario>
+        <precio>50€</precio>
+    </objeto>
+</inventario>
